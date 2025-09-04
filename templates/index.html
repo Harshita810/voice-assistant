@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voice Assistant — Flask Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="header">
+        <div class="logo">VA</div>
+        <div>
+          <div class="title">Voice Assistant — Flask Demo</div>
+          <div class="subtitle">Uses Flask backend for smarter responses</div>
+        </div>
+      </div>
+
+      <div class="assistant">
+        <div class="panel">
+          <div class="screen">
+            <div class="transcript" id="transcript">
+              Click <strong>Mic</strong> and speak — your transcript will appear here.
+            </div>
+            <div class="assistant-response" id="response"></div>
+          </div>
+
+          <div class="controls">
+            <button class="btn mic" id="micBtn">
+              🎤 <span id="micLabel">Start</span>
+            </button>
+            <div class="status" id="status">Status: Idle</div>
+            <button class="btn" id="clearBtn">✨ Clear</button>
+          </div>
+
+          <div class="chips" id="chips">
+            <div class="chip">Hello</div>
+            <div class="chip">What time is it?</div>
+            <div class="chip">Tell me a joke</div>
+            <div class="chip">Who created you?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

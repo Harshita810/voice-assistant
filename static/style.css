@@ -1,0 +1,91 @@
+/* Reset + fonts */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+body {
+  background: linear-gradient(135deg, #1a1c2c, #2a2d44, #1f2238);
+  color: #e6eef8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.logo {
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg,#7c3aed,#06b6d4);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 18px; color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+.title { font-size: 20px; font-weight: 600; }
+.subtitle { font-size: 13px; color: #bcd3f7; }
+
+/* Screen */
+.screen {
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  padding: 14px;
+  min-height: 140px;
+  border: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 14px;
+}
+.transcript { font-size: 15px; color: #e7f0ff; }
+.assistant-response { margin-top: 10px; font-size: 14px; color: #d4e9ff; }
+
+/* Buttons */
+.controls { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.btn {
+  background: rgba(255,255,255,0.07);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  color: #fff;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.4); }
+.mic { background: linear-gradient(135deg,#ef4444,#f97316); }
+
+/* Status */
+.status {
+  font-size: 13px;
+  color: #bcd3f7;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.05);
+}
+
+/* Chips */
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip {
+  background: rgba(255,255,255,0.08);
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.chip:hover { background: rgba(255,255,255,0.15); }
+
+.small { font-size: 12px; color: #9fb6de; margin-top: 10px; }
