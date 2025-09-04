@@ -1,0 +1,1 @@
+✨ A beginner-friendly Voice Assistant project built with Python (Flask), HTML, CSS, and JavaScript. It uses speech recognition and text-to-speech APIs to interact with users. Created while learning backend integration, APIs, and making conversations more natural and real.
